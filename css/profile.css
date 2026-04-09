@@ -1,0 +1,207 @@
+/* ===============================
+   PROFILE PAGE – ROCK PULSE
+================================ */
+.container {
+    width: 100%;
+    max-width: 1432px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    gap: 20px;
+}
+
+.header-menu {
+    display: flex;
+    gap: 90px;
+    flex-grow: 1;
+    justify-content: center;
+    list-style: none;
+
+}
+
+.button-primary {
+    font-size: 30px;
+    font-family: 'Metal Mania';
+    color: var(--color-primary-light);
+    background-color: var(--color-brand);
+    border: 5px solid var(--color-brand);
+    border-radius: 18px;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+
+.button-primary:hover {
+    background-color: var(--color-brand-dark);
+    border: 5px solid var(--color-brand-dark);
+
+}
+
+.profile-link {
+    display: flex;
+    align-items: center;
+}
+
+
+body {
+    background-color: #000;
+    font-family: 'Metal Mania', cursive;
+    margin: 0;
+    color: #fafafa;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+    background: #000;
+    border-bottom: 1px solid #8B1919;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-menu {
+    display: flex;
+    gap: 80px;
+    list-style: none;
+    
+}
+
+.link {
+    font-size: 28px;
+    color: #fafafa;
+    text-decoration: none;
+}
+
+.link:hover {
+    color: #CC1414;
+}
+
+/* ---------- PROFILE PAGE ---------- */
+.profile-page {
+    min-height: calc(100vh - 120px);
+    display: flex;
+    align-items: center;
+}
+
+.profile-card {
+    margin: 0 auto;
+    max-width: 700px;
+    padding: 60px 50px;
+    background: radial-gradient(circle at top, #151414, #000);
+    border-radius: 30px;
+    border: 2px solid #8B1919;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(204, 20, 20, 0.35);
+    animation: fadeIn 0.8s ease;
+}
+
+/* ---------- AVATAR ---------- */
+.profile-avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #CC1414;
+    margin-bottom: 30px;
+    object-fit: cover;
+    box-shadow: 0 0 25px rgba(204, 20, 20, 0.6);
+}
+
+/* ---------- TEXT ---------- */
+.profile-title {
+    font-size: 56px;
+    margin-bottom: 20px;
+}
+
+.profile-text {
+    font-size: 26px;
+    line-height: 1.6;
+    margin-bottom: 50px;
+    color: #ddd;
+}
+
+/* ---------- BUTTONS ---------- */
+.profile-actions {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-btn {
+    padding: 14px 34px;
+    font-size: 26px;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #fff;
+    background: #CC1414;
+    border: 3px solid #CC1414;
+    transition: all 0.3s ease;
+}
+
+.profile-btn:hover {
+    background: #8B1919;
+    border-color: #8B1919;
+    transform: scale(1.07);
+}
+
+.profile-btn.secondary {
+    background: transparent;
+    border: 3px solid #CC1414;
+}
+
+.profile-btn.secondary:hover {
+    background: #CC1414;
+}
+
+/* ---------- ANIMATION ---------- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .profile-title {
+        font-size: 42px;
+    }
+
+    .profile-text {
+        font-size: 22px;
+    }
+
+    .header-menu {
+        gap: 40px;
+    }
+}
+
+.profile-page {
+    min-height: calc(100vh - 120px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-page .container {
+    display: flex;
+    justify-content: center;
+}
